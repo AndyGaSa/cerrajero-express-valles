@@ -1,6 +1,6 @@
 # García Llaves
 
-Cerrajero de urgencias. Una persona, no una central. Tel 673 252 134.
+Cerrajero de urgencias. Una persona, no una central. Tel 673 252 133.
 Web estática es / ca / en. Marca pública: García Llaves.
 
 Canónico hoy: https://cerrajero-express-valles.vercel.app
