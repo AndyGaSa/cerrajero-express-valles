@@ -1,55 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://cerrajero-express-valles.vercel.app/</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/servicios/apertura-de-puertas</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/servicios/cambio-de-bombin</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/servicios/apertura-de-coches</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/servicios/cerrajero-noche-festivo</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/zonas/la-llagosta</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/zonas/mollet-del-valles</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/zonas/santa-perpetua-de-mogoda</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/zonas/montcada-i-reixac</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/zonas/ripollet</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/zonas/badalona</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/zonas/sant-adria-de-besos</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/zonas/barcelona</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/contacto</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/privacidad</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/ca/</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/ca</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/ca/contacto</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/ca/servicios</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/ca/servicios/apertura-de-coches</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/ca/servicios/apertura-de-puertas</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/ca/servicios/cambio-de-bombin</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/ca/servicios/apertura-de-coches</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/ca/servicios/cerrajero-noche-festivo</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/ca/zonas</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/ca/zonas/badalona</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/ca/zonas/barcelona</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/ca/zonas/la-llagosta</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/ca/zonas/mollet-del-valles</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/ca/zonas/santa-perpetua-de-mogoda</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/ca/zonas/montcada-i-reixac</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/ca/zonas/ripollet</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/ca/zonas/badalona</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/ca/zonas/sant-adria-de-besos</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/ca/zonas/barcelona</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/ca/contacto</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/ca/privacidad</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/en/</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/ca/zonas/santa-perpetua-de-mogoda</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/contacto</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/en</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/en/contacto</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/en/servicios</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/en/servicios/apertura-de-coches</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/en/servicios/apertura-de-puertas</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/en/servicios/cambio-de-bombin</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/en/servicios/apertura-de-coches</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/en/servicios/cerrajero-noche-festivo</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/en/zonas</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/en/zonas/badalona</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/en/zonas/barcelona</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/en/zonas/la-llagosta</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/en/zonas/mollet-del-valles</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/en/zonas/santa-perpetua-de-mogoda</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/en/zonas/montcada-i-reixac</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/en/zonas/ripollet</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/en/zonas/badalona</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/en/zonas/sant-adria-de-besos</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/en/zonas/barcelona</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/en/contacto</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/en/privacidad</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/llms.txt</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/en/zonas/santa-perpetua-de-mogoda</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/servicios</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/servicios/apertura-de-coches</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/servicios/apertura-de-puertas</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/servicios/cambio-de-bombin</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/servicios/cerrajero-noche-festivo</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/zonas</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/ca/servicios</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/ca/zonas</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/en/servicios</loc></url>
-  <url><loc>https://cerrajero-express-valles.vercel.app/en/zonas</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/zonas/badalona</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/zonas/barcelona</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/zonas/la-llagosta</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/zonas/mollet-del-valles</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/zonas/montcada-i-reixac</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/zonas/ripollet</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/zonas/sant-adria-de-besos</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/zonas/santa-perpetua-de-mogoda</loc></url>
 </urlset>

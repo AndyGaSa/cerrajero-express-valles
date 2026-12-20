@@ -45,10 +45,6 @@
 
   // Visitas y clics en Llamar / WhatsApp. El script solo mide si Analytics está activado en Vercel.
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-  var insights = document.createElement('script');
-  insights.defer = true;
-  insights.src = '/_vercel/insights/script.js';
-  document.head.appendChild(insights);
 
   document.addEventListener('click', function (event) {
     var link = event.target.closest('a');
@@ -58,7 +54,7 @@
     if (!name) return;
     window.va('event', {
       name: name,
-      data: { path: location.pathname }
+      data: { path: location.pathname, placement: link.closest(".sticky-call") ? "mobile" : link.closest("header") ? "header" : link.closest("footer") ? "footer" : "content" }
     });
   });
 })();

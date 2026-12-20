@@ -8,9 +8,9 @@ Dominio a comprar, libre a 2026-10-08 en DonDominio: **garciallaves.es** (6,95 �
 
 Cuando el dominio esté en Vercel, sustituir la URL de vercel.app en canonical, hreflang, Open Graph, JSON-LD, robots.txt y sitemap.xml.
 
-## Publicado
+## Contenido
 
-- Home: wordmark GARCÍA LLAVES, H1 «Cerrajero urgente. Me desplazo.», precio antes de salir, llamar y WhatsApp.
+- Home: wordmark GARCÍA LLAVES, H1 «Cerrajero urgente en el Vallès y Badalona», precio antes de salir, llamar y WhatsApp.
 - Servicios: apertura de puertas, cambio de bombín, apertura de coche, noche y festivo solo si contesta.
 - Zonas: La Llagosta, Mollet, Santa Perpètua, Montcada, Ripollet, Badalona, Sant Adrià, Barcelona norte y zona baja.
 - Sin dirección publicada. Sin reseñas. Sin promesa de 24 h ni de minutos cerrados.
