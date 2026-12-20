@@ -268,7 +268,7 @@ main details p { margin: 0 0 .9rem; }
 .footer-grid { display: grid; gap: 1.25rem; }
 .site-footer ul { list-style: none; padding: 0; margin: 0; }
 .site-footer li { margin: .35rem 0; }
-.site-footer a { color: var(--muted); text-decoration: none; }
+.site-footer a:not(.btn) { color: var(--muted); text-decoration: none; }
 .sticky-call {
   position: fixed;
   left: 0;
@@ -423,3 +423,11 @@ main details p { margin: 0 0 .9rem; }
 @media(max-width:1050px) and (min-width:960px){.header-inner {gap:.6rem} .site-nav ul {gap:.65rem}}
 .lang-menu .preferred { box-shadow:inset 3px 0 var(--cta) }
 .lang-btn.suggest::after { content:""; position:absolute; top:4px; right:4px; width:8px; height:8px; border-radius:50%; background:var(--cta) }
+
+/* Keep keyboard focus clear of the header and mobile call bar. */
+html { scroll-padding-block: 86px calc(82px + env(safe-area-inset-bottom)) }
+.site-footer { padding-bottom:calc(6.2rem + env(safe-area-inset-bottom)) }
+@media (min-width:960px) {
+  html { scroll-padding-bottom:12px }
+  .site-footer { padding-bottom:1.6rem }
+}

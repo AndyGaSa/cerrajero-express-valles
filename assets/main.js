@@ -8,7 +8,7 @@
     var btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'lang-btn';
-    btn.setAttribute('aria-label', summary.getAttribute('aria-label') || 'Idioma');
+    btn.setAttribute('aria-label', summary.textContent.trim() + ' · ' + (summary.getAttribute('aria-label') || 'Idioma'));
     btn.setAttribute('aria-expanded', 'false');
     btn.innerHTML = summary.innerHTML;
     var wrap = document.createElement('div');
@@ -51,6 +51,15 @@
       var btn = box.querySelector('.lang-btn');
       if (btn) btn.setAttribute('aria-expanded', 'false');
     });
+  });
+
+  document.addEventListener('keydown', function (event) {
+    if (event.key !== 'Escape') return;
+    var trigger = document.querySelector('.lang-dd.open .lang-btn, .nav-toggle[aria-expanded="true"]');
+    if (trigger) {
+      trigger.click();
+      trigger.focus();
+    }
   });
 
   // Visitas y clics en Llamar / WhatsApp. El script solo mide si Analytics está activado en Vercel.
