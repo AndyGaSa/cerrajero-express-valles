@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 410">
+<defs>
+<path id="key" fill-rule="evenodd" d="M0-70H38L69-36V-22H91V-18H265L281-2 264 18H246L231 4 216 18H201L189 7 177 18H158L143 3 127 18H91V23H69V36L38 70H-38L-69 36V-36L-38-70Z M-42-17a17 17 0 1 0 0 34 17 17 0 1 0 0-34"/>
+</defs>
+<g transform="translate(145 124) rotate(47)">
+<use href="#key" y="9" fill="#cc8828" stroke="#142454" stroke-width="4"/>
+<use href="#key" fill="#ffda67" stroke="#142454" stroke-width="4"/>
+<path d="M94-8H265M94-1H243" fill="none" stroke="#cf902b" stroke-width="4"/>
+<path d="M94-5H265M94 2H243" fill="none" stroke="#ffefb5" stroke-width="2"/>
+<path d="M-23-56H31L56-30V30L31 56H-23" fill="none" stroke="#d39431" stroke-width="3"/>
+<path d="M36-20A28 28 0 1 0 36 20V1H17" fill="none" stroke="#172c6b" stroke-width="10"/>
+</g>
+<g transform="translate(58 144) rotate(-8)" stroke="#142454" stroke-width="4">
+<rect x="-32" y="-24" width="72" height="185" rx="35" fill="#829ace"/>
+<rect x="-38" y="-28" width="72" height="185" rx="35" fill="#fffdf3"/>
+<circle cx="-2" cy="0" r="10" fill="#2044bd"/>
+<text transform="translate(8 79) rotate(90)" font-family="Arial,sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#172c6b" stroke="none">GARCÍA</text>
+<text transform="translate(-10 79) rotate(90)" font-family="Arial,sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#172c6b" stroke="none">LLAVES</text>
+</g>
+<path d="M55 144A61 61 0 1 1 142 47M54 144Q105 171 116 93" fill="none" stroke="#142454" stroke-width="13" stroke-linecap="round"/>
+<path d="M55 144A61 61 0 1 1 142 47M54 144Q105 171 116 93" fill="none" stroke="#e6ecff" stroke-width="7" stroke-linecap="round"/>
+<path d="M320 49V117M286 83H354M378 130V162M362 146H394M177 332V370M158 351H196" fill="none" stroke="#ffe78c" stroke-width="6" stroke-linecap="round"/>
+</svg>
