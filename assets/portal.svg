@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 460">
+<defs>
+ <pattern id="wall" width="100" height="48" patternUnits="userSpaceOnUse"><path d="M0 0H100M0 24H100M50 0V24M0 24V48" stroke="#b89969" stroke-width=".8" fill="none"/></pattern>
+ <pattern id="grain" width="7" height="60" patternUnits="userSpaceOnUse"><path d="M2 0Q0 23 2 60" fill="none" stroke="#faefd6" opacity=".14"/></pattern>
+ <g id="leaf" stroke="#113930">
+ <rect width="99" height="263" fill="#326656" stroke-width="3"/>
+ <rect width="99" height="263" fill="url(#grain)"/>
+ <path d="M10 10H89V165H10ZM10 180H89V252H10Z" fill="#164438" stroke="#cda665"/>
+ <path d="M17 17H82V158H17ZM17 187H82V245H17Z" fill="#497865"/>
+ <rect x="25" y="25" width="49" height="125" fill="#f2d8a4" stroke-width="4"/>
+ <path d="M50 24V151M25 86H74M25 48Q50 2 74 48T25 86Q50 168 74 126T25 86M25 86Q50 2 74 48M25 126Q50 168 74 86" fill="none" stroke-width="2.5"/>
+ <path d="M24 216 50 193 76 216 50 239Z" fill="#326656"/>
+ <circle cx="50" cy="216" r="5" fill="#cda665"/>
+ <circle cx="89" cy="171" r="7" fill="#ebbd67"/>
+ </g>
+ <g id="plant" stroke="#234a3b" fill="#62825c"><path d="M0 0Q-24-48-5-95M0 0Q0-60 26-72M0 0Q-18-42-43-44" fill="none" stroke-width="2"/>
+ <path d="M-11-62Q-48-79-35-96Q-11-85-11-62M-8-83Q-20-116 5-121Q15-102-8-83M-12-52Q-7-85 12-84Q15-69-12-52M4-46Q2-78 35-82Q31-57 4-46M-20-31Q-55-27-55-57Q-35-55-20-31M1-18Q6-49 37-41Q33-20 1-18"/>
+ <path d="M-28 0H28L20 46H-20Z" fill="#b85c38"/><path d="M-32 0H32V11H-32Z" fill="#d6814f"/></g>
+</defs>
+<path d="M38 425V180A187 158 0 0 1 412 180V425Z" fill="#eedab5"/>
+<path d="M38 425V180A187 158 0 0 1 412 180V425Z" fill="url(#wall)"/>
+<g stroke="#443e2a" stroke-width="2">
+<path d="M95 425V155A130 130 0 0 1 355 155V425Z" fill="#d7ae75"/>
+<path d="M105 425V155A120 120 0 0 1 345 155V425Z" fill="#f8eaca"/>
+<path d="M115 425V155A110 110 0 0 1 335 155V425Z" fill="#164438"/>
+<path d="M126 145A99 99 0 0 1 324 145Z" fill="#edc780"/>
+<path d="M126 145H324M225 145 137 108M225 145 160 72M225 145 194 51M225 145 225 45M225 145 256 51M225 145 290 72M225 145 313 108M187 145A38 38 0 0 1 263 145M151 145A74 74 0 0 1 299 145" fill="none" stroke="#164438" stroke-width="4"/>
+<path d="M205 22H245L238 48H212Z" fill="#fbebc9"/>
+<path d="M88 145H121V158H88ZM329 145H362V158H329Z" fill="#f8eaca"/>
+<use href="#leaf" x="125" y="157"/><use href="#leaf" transform="translate(325 157) scale(-1 1)"/>
+<path d="M17 425H433M85 425V436H365V425M70 447V436H380V447M40 447H407" fill="#dfbe90"/>
+<rect x="365" y="224" width="29" height="51" rx="3" fill="#bb905e"/>
+<path d="M370 233H389M370 240H389M370 247H389"/><circle cx="379" cy="263" r="4" fill="#f8eaca"/>
+</g>
+<use href="#plant" transform="translate(73 379) scale(1.16)"/><use href="#plant" transform="translate(379 391) scale(-.84 .84)"/>
+</svg>
