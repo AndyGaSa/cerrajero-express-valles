@@ -48,4 +48,12 @@
   <url><loc>https://cerrajero-express-valles.vercel.app/zonas/ripollet</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/zonas/sant-adria-de-besos</loc></url>
   <url><loc>https://cerrajero-express-valles.vercel.app/zonas/santa-perpetua-de-mogoda</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/fr</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/de</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/it</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/pt</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/nl</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/zh</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/ja</loc></url>
+  <url><loc>https://cerrajero-express-valles.vercel.app/ko</loc></url>
 </urlset>

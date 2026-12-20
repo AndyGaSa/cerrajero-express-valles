@@ -1,7 +1,7 @@
 # García Llaves
 
 Cerrajero de urgencias. Una persona, no una central. Tel 673 252 133.
-Web estática es / ca / en. Marca pública: García Llaves.
+Web estática es / ca / en con páginas para visitantes en fr, de, it, pt, nl, zh, ja y ko. Marca pública: García Llaves.
 
 Canónico hoy: https://cerrajero-express-valles.vercel.app
 Dominio a comprar, libre a 2026-10-08 en DonDominio: **garciallaves.es** (6,95 € + IVA). El `.com` solo si se quiere redirigir. Sin guion, sin ciudad, sin 24h.

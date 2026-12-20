@@ -412,3 +412,14 @@ main details p { margin: 0 0 .9rem; }
  .sticky-call .btn { font-size:.84rem; gap:.3rem }
 }
 @media(max-width:390px){ .sticky-call .btn::before { display:none } }
+.lang-menu { max-height: min(72dvh, 550px); overflow-y:auto; overscroll-behavior:contain }
+.lang-menu a:hover,.lang-menu a:focus-visible { background:#394e6d }
+.visitor .header-inner { justify-content:space-between }
+.visitor #area { scroll-margin-top:80px }
+.visitor h1 { overflow-wrap:anywhere; text-wrap:balance }
+.visitor:lang(ko) { word-break:keep-all; overflow-wrap:anywhere }
+.visitor .hero-actions { flex-wrap:wrap }
+@media(max-width:359px){.visitor .sticky-call .btn { font-size:.76rem }}
+@media(max-width:1050px) and (min-width:960px){.header-inner {gap:.6rem} .site-nav ul {gap:.65rem}}
+.lang-menu .preferred { box-shadow:inset 3px 0 var(--cta) }
+.lang-btn.suggest::after { content:""; position:absolute; top:4px; right:4px; width:8px; height:8px; border-radius:50%; background:var(--cta) }

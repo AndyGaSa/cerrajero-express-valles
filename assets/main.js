@@ -13,6 +13,16 @@
     btn.innerHTML = summary.innerHTML;
     var wrap = document.createElement('div');
     wrap.className = 'lang-dd';
+    // Suggest the browser language without overriding a visitor's chosen URL.
+    var preferred = (navigator.language || '').split('-')[0];
+    var match = Array.from(menu.querySelectorAll('a')).find(function (link) {
+      return link.hreflang.split('-')[0] === preferred;
+    });
+    if (match && preferred !== document.documentElement.lang.split('-')[0]) {
+      menu.prepend(match);
+      match.classList.add('preferred');
+      btn.classList.add('suggest');
+    }
     wrap.appendChild(btn);
     wrap.appendChild(menu);
     details.replaceWith(wrap);
