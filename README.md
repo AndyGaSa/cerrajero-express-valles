@@ -15,3 +15,7 @@ Cuando el dominio esté en Vercel, sustituir la URL de vercel.app en canonical, 
 - Zonas: La Llagosta, Mollet, Santa Perpètua, Montcada, Ripollet, Badalona, Sant Adrià, Barcelona norte y zona baja.
 - Sin dirección publicada. Sin reseñas. Sin promesa de 24 h ni de minutos cerrados.
 - No usar Clau Nord ni Cerrajero Express Vallès.
+
+## Desarrollo
+
+Web estática sin dependencias ni build. Con Bun: `bun run lint` y `bun run check` (oxlint sobre `assets/main.js`, versión fijada vía `bunx`), `bun run fmt` / `bun run fmt:check` (oxfmt). No hay tests. El código actual no está formateado con oxfmt; `fmt:check` fallará hasta un formateo dedicado.
