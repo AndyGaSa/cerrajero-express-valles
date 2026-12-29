@@ -498,3 +498,7 @@ h1,h2 { letter-spacing:-.04em }
  .cover .assurance { font-size:.88rem; margin:0 }
 }
 @media(max-width:360px) { .logo {font-size:.92rem} }
+
+
+.cover .dispatch-cta, .dispatch-cta { background: #106047; border-color: #106047; color: #fff; }
+.cover .dispatch-cta:hover, .dispatch-cta:hover { background: #0a4634; border-color: #0a4634; }
