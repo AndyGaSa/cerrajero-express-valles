@@ -1,3 +1,5 @@
+import { coreZones, priceBands, standardLaborCents, suggestedPrice } from '/assets/launch-pricing.js'
+
 const $ = selector => document.querySelector(selector)
 const formatMoney = cents => (cents / 100).toLocaleString('es-ES', { style: 'currency', currency: 'EUR' })
 const states = { pending: 'Pendiente', quoted: 'Presupuesto enviado', accepted: 'Presupuesto aceptado', enroute: 'En camino', arrived: 'Ha llegado', completed: 'Finalizado', cancelled: 'Cancelado' }
@@ -369,7 +371,37 @@ async function panelPage() {
     const submit = node('button', 'primary', 'Enviar presupuesto')
     submit.type = 'submit'
     submit.disabled = !available || active
-    form.append(labeledInput('Precio total al cliente (€)', price), labeledInput('Qué incluye el presupuesto', note), submit)
+    const band = node('select')
+    band.name = 'band'
+    const initial = node('option', '', 'Selecciona la franja real del servicio')
+    initial.value = ''
+    band.append(initial)
+    for (const item of priceBands) {
+      const option = node('option', '', item.label)
+      option.value = item.id
+      band.append(option)
+    }
+    const reference = node('p', 'fine')
+    const useReference = button('Usar referencia', 'secondary compact', () => {
+      const cents = suggestedPrice(job.service, job.zone, band.value)
+      if (cents !== null) price.value = (cents / 100).toFixed(2)
+    })
+    function updateReference() {
+      const cents = suggestedPrice(job.service, job.zone, band.value)
+      useReference.hidden = cents === null
+      reference.textContent = cents !== null
+        ? 'Referencia de lanzamiento: ' + formatMoney(cents) + ', IVA y desplazamiento incluidos. Solo caso estándar sin piezas. Confirma la dificultad antes de presupuestar.'
+        : !coreZones.includes(job.zone)
+          ? 'Fuera de la zona de lanzamiento: calcula el presupuesto total manualmente.'
+          : job.service === 'cylinder'
+            ? 'Cambio estándar laborable: mano de obra desde ' + formatMoney(standardLaborCents) + ' más pieza. Presupuesta el total con IVA y desplazamiento.'
+            : ['door', 'locked'].includes(job.service)
+              ? 'Selecciona una franja. Los festivos usan la tarifa nocturna aunque sean laborables.'
+              : 'Servicio a valorar: calcula el presupuesto total manualmente.'
+    }
+    band.addEventListener('change', updateReference)
+    updateReference()
+    form.append(labeledInput('Franja del servicio', band), reference, useReference, labeledInput('Precio total al cliente (€)', price), labeledInput('Qué incluye el presupuesto', note), submit)
     form.addEventListener('submit', async event => {
       event.preventDefault()
       if (!form.reportValidity()) return
@@ -474,11 +506,11 @@ async function panelPage() {
     const fingerprint = JSON.stringify([data.pending, data.operator.available, Boolean(active)])
     if (fingerprint !== pendingFingerprint) {
       pendingFingerprint = fingerprint
-      const drafts = new Map([...$('#pending-list').querySelectorAll('[data-job-id]')].map(card => [card.dataset.jobId, [card.querySelector('[name=price]').value, card.querySelector('[name=note]').value]]))
+      const drafts = new Map([...$('#pending-list').querySelectorAll('[data-job-id]')].map(card => [card.dataset.jobId, [card.querySelector('[name=price]').value, card.querySelector('[name=note]').value, card.querySelector('[name=band]').value]]))
       $('#pending-list').replaceChildren(...(data.pending.length ? data.pending.map(job => pendingCard(job, Boolean(data.operator.available), Boolean(active))) : [empty('Todavía no hay solicitudes pendientes.')]))
       for (const card of $('#pending-list').querySelectorAll('[data-job-id]')) {
         const draft = drafts.get(card.dataset.jobId)
-        if (draft) { card.querySelector('[name=price]').value = draft[0]; card.querySelector('[name=note]').value = draft[1] }
+        if (draft) { card.querySelector('[name=price]').value = draft[0]; card.querySelector('[name=note]').value = draft[1]; const band = card.querySelector('[name=band]'); band.value = draft[2]; band.dispatchEvent(new Event('change')) }
       }
     }
     const activeKey = JSON.stringify(active && [active.id, active.status, active.price_cents, active.address, active.quote_note, active.eta_at])
@@ -555,3 +587,4 @@ const page = document.body.dataset.page
 if (page === 'request') void requestPage()
 if (page === 'track') void trackPage()
 if (page === 'panel') void panelPage()
+
