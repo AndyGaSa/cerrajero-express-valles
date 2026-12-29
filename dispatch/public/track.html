@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#142454">
+  <title>Tu asistencia | García Llaves</title>
+  <link rel="icon" href="/dispatch-assets/icon.svg">
+  <link rel="stylesheet" href="/dispatch-assets/app.css">
+  <script type="module" src="/dispatch-assets/app.js"></script>
+</head>
+<body data-page="track">
+  <header class="topbar"><a class="brand" href="/">García Llaves<span>Tu asistencia</span></a><a class="phone" href="tel:+34673252133">Llamar</a></header>
+  <main class="shell">
+    <section class="intro"><p class="eyebrow" id="reference">Tu solicitud</p><h1 id="track-title">Consultando tu solicitud…</h1><p id="track-description" role="status"></p></section>
+    <p id="track-error" class="card error" role="alert" hidden></p>
+    <section id="tracking" hidden>
+      <div class="card track-card">
+        <div class="track-header"><div><p class="fine">Servicio solicitado</p><h2 id="track-service"></h2><p id="track-zone"></p></div><span class="badge" id="track-state"></span></div>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+      <div class="card" id="quote-card" hidden><div class="track-header"><div><p class="fine">Precio total acordado</p><p class="price" id="track-price"></p></div><div><p class="fine">Profesional asignado</p><strong id="track-technician"></strong></div></div><p id="track-note"></p>
+        <form id="accept-form" hidden>
+          <label for="address">Dirección para el desplazamiento</label><textarea id="address" maxlength="240" minlength="5" autocomplete="street-address" rows="2" required placeholder="Calle, número y detalles necesarios"></textarea>
+          <label class="check"><input type="checkbox" id="confirm-authorized" required><span>Confirmo que tengo derecho a solicitar esta intervención.</span></label>
+          <button type="submit" class="primary">Aceptar presupuesto y solicitar desplazamiento</button>
+        </form>
+      </div>
+      <div class="card" id="location-card" hidden><div class="track-header"><div><p class="fine">Llegada estimada</p><p id="eta" class="price">—</p></div><span id="gps-status" class="badge"></span></div><p class="fine" id="position-info"></p><button class="secondary" type="button" id="show-map" hidden>Mostrar mapa en directo</button><div id="map-container" hidden><p class="fine">Mapa de OpenStreetMap. Al mostrarlo, el proveedor recibe la zona aproximada del profesional.</p><iframe title="Ubicación aproximada del profesional" id="live-map" referrerpolicy="no-referrer" loading="lazy"></iframe><a id="open-map" class="secondary" target="_blank" rel="noopener noreferrer">Abrir en OpenStreetMap</a><button type="button" class="secondary" id="hide-map">Ocultar mapa</button></div><p class="fine">Estimación facilitada por el profesional, no garantía. La ubicación se actualiza mientras comparte GPS.</p></div>
+      <div class="card actions" id="tracking-actions"><button type="button" class="secondary" id="copy-link">Copiar enlace privado</button><button type="button" class="secondary danger" id="cancel" hidden>Cancelar solicitud</button></div>
+      <p id="track-action-error" class="error" role="alert" hidden></p>
+    </section>
+    <section class="card fallback"><h2>¿Necesitas hablar con nosotros?</h2><div class="actions"><a class="secondary" href="tel:+34673252133">Llamar</a><a class="secondary whatsapp" href="https://wa.me/34673252133">WhatsApp</a></div></section>
+  </main>
+  <footer class="footer">No compartas tu enlace de seguimiento con terceros.</footer>
+</body>
+</html>
