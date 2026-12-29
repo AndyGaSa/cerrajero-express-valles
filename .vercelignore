@@ -1,0 +1,5 @@
+dispatch/
+Dockerfile.dispatch
+compose.dispatch.yml
+.env.dispatch*
+data/
