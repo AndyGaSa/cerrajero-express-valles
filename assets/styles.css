@@ -502,3 +502,13 @@ h1,h2 { letter-spacing:-.04em }
 
 .cover .dispatch-cta, .dispatch-cta { background: #106047; border-color: #106047; color: #fff; }
 .cover .dispatch-cta:hover, .dispatch-cta:hover { background: #0a4634; border-color: #0a4634; }
+
+
+.pricing-table-wrap { overflow-x: auto; margin: 1.25rem 0; }
+.pricing-table { width: 100%; border-collapse: collapse; text-align: left; }
+.pricing-table th, .pricing-table td { padding: .8rem .55rem; border-bottom: 1px solid var(--border); }
+.pricing-table thead th { font-size: .9rem; vertical-align: bottom; color: var(--text); }
+.pricing-table tbody td { font-size: clamp(1.05rem, 3.5vw, 1.5rem); font-weight: 700; white-space: nowrap; }
+.pricing-table tbody th { font-size: .95rem; font-weight: 600; }
+.pricing-table small { font-size: .75rem; font-weight: 400; }
+@media (min-width: 700px) { .pricing-table th, .pricing-table td { padding: 1rem 1.25rem; } }
