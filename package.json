@@ -6,6 +6,9 @@
     "lint": "bunx oxlint@1.99.0 assets/main.js",
     "check": "bunx oxlint@1.99.0 assets/main.js",
     "fmt": "bunx oxfmt@0.84.0 assets/main.js",
-    "fmt:check": "bunx oxfmt@0.84.0 --check assets/main.js"
+    "fmt:check": "bunx oxfmt@0.84.0 --check assets/main.js",
+    "dispatch:start": "node dispatch/server.mjs",
+    "dispatch:test": "node --test dispatch/test/*.test.mjs",
+    "dispatch:hash": "node dispatch/hash-password.mjs"
   }
 }
