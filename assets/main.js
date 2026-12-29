@@ -85,3 +85,28 @@
     });
   });
 })();
+
+
+;(async function () {
+  if (!document.documentElement.lang.startsWith('es')) return
+  var actions = document.querySelectorAll('.hero-actions')
+  if (!actions.length) return
+  try {
+    var response = await fetch('/api/dispatch/health', { cache: 'no-store', signal: AbortSignal.timeout(2500) })
+    if (!response.ok || !(response.headers.get('content-type') || '').includes('application/json')) return
+    var data = await response.json()
+    if (data.ready !== true || !Number.isInteger(data.available) || data.available < 1) return
+    actions.forEach(function (container) {
+      var link = document.createElement('a')
+      link.className = 'btn btn-cta btn-lg dispatch-cta'
+      link.href = '/solicitar'
+      link.textContent = 'Solicitar asistencia online'
+      link.addEventListener('click', function () {
+        if (typeof window.va === 'function') window.va('event', { name: 'dispatch_request_click', data: { path: location.pathname } })
+      })
+      container.prepend(link)
+    })
+  } catch {
+    return
+  }
+})();

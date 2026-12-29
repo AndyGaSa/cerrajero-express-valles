@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#142454">
+  <title>Solicitar asistencia | García Llaves</title>
+  <link rel="icon" href="/dispatch-assets/icon.svg">
+  <link rel="stylesheet" href="/dispatch-assets/app.css">
+  <script type="module" src="/dispatch-assets/app.js"></script>
+</head>
+<body data-page="request">
+  <header class="topbar"><a class="brand" href="/">García Llaves<span>Asistencia a domicilio</span></a><a class="phone" href="tel:+34673252133">Llamar</a></header>
+  <main class="shell">
+    <section class="intro">
+      <p class="eyebrow">Asistencia local</p>
+      <h1>¿Necesitas un cerrajero?</h1>
+      <p>Indícanos la zona y qué ha pasado. Te confirmamos el precio antes de salir.</p>
+      <div id="availability" class="availability" role="status">Comprobando disponibilidad…</div>
+    </section>
+    <form id="request-form" class="card" hidden>
+      <label for="zone">¿Dónde necesitas ayuda?</label>
+      <select id="zone" name="zone" required>
+        <option value="">Selecciona tu zona</option>
+        <optgroup label="Vallès"><option>La Llagosta</option><option>Mollet del Vallès</option><option>Santa Perpètua de Mogoda</option><option>Montcada i Reixac</option><option>Ripollet</option><option>Sant Fost de Campsentelles</option><option>Martorelles</option></optgroup>
+        <optgroup label="Barcelona y alrededores"><option>Vall d’Hebron</option><option>Montbau</option><option>Horta</option><option>La Teixonera</option><option>Sant Genís dels Agudells</option><option>Nou Barris</option><option>Badalona</option><option>Sant Adrià de Besòs</option></optgroup>
+        <option>Otra zona</option>
+      </select>
+      <fieldset>
+        <legend>¿Qué ha ocurrido?</legend>
+        <div class="choices">
+          <label><input required type="radio" name="service" value="door"><span>Puerta cerrada de golpe<small>Las llaves se han quedado dentro</small></span></label>
+          <label><input type="radio" name="service" value="locked"><span>Puerta cerrada con llave<small>Llave perdida, rota o cerradura bloqueada</small></span></label>
+          <label><input type="radio" name="service" value="cylinder"><span>Cambio de bombín<small>Reparación o mejora de la cerradura</small></span></label>
+          <label><input type="radio" name="service" value="car"><span>Apertura de vehículo</span></label>
+          <label><input type="radio" name="service" value="other"><span>Otra incidencia</span></label>
+        </div>
+      </fieldset>
+      <label for="contact">Teléfono de contacto</label>
+      <input id="contact" name="phone" type="tel" autocomplete="tel" maxlength="24" minlength="7" placeholder="+34 600 000 000" required>
+      <label for="description">Detalles adicionales <small>(opcional)</small></label>
+      <textarea id="description" rows="3" name="description" maxlength="400" placeholder="Describe brevemente el problema. No incluyas códigos ni datos de llaves."></textarea>
+      <label class="check"><input type="checkbox" name="authorized" required><span>Estoy autorizado a solicitar el acceso o la intervención en este inmueble o vehículo.</span></label>
+      <label class="check"><input type="checkbox" name="privacy" required><span>He leído la <a href="#privacy">información de privacidad</a> de este servicio.</span></label>
+      <button id="submit" class="primary" type="submit">Solicitar presupuesto</button>
+      <p class="fine">Sin pago ni compromiso. No se realizará ningún desplazamiento hasta que aceptes el presupuesto.</p>
+      <p id="request-error" class="error" role="alert" hidden></p>
+    </form>
+    <section id="fallback" class="card fallback"><h2>¿Prefieres hablar directamente?</h2><p>También puedes explicar tu incidencia por teléfono o WhatsApp.</p><div class="actions"><a class="secondary" href="tel:+34673252133">Llamar</a><a class="secondary whatsapp" href="https://wa.me/34673252133">WhatsApp</a></div></section>
+    <details id="privacy" class="card privacy"><summary>Información de privacidad del servicio</summary><p>García Llaves utiliza el teléfono, la zona y la descripción para gestionar tu solicitud y, si aceptas un presupuesto, la dirección para efectuar el desplazamiento. No facilites contraseñas, códigos de acceso ni imágenes de llaves. Solo los profesionales autorizados acceden a la solicitud para prestar el servicio.</p><p>El enlace privado de seguimiento permite consultar y confirmar o cancelar el aviso. No lo compartas con terceros. Los datos operativos se eliminan del sistema 30 días después del cierre; las obligaciones de facturación y conservación legal se gestionan por separado. Puedes solicitar información sobre tus datos contactando con García Llaves en el 673 252 133. Consulta también el <a href="/privacidad">aviso general de privacidad</a>.</p></details>
+  </main>
+  <footer class="footer">García Llaves · Servicio a domicilio</footer>
+</body>
+</html>
